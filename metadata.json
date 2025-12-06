@@ -1,0 +1,5 @@
+{
+  "name": "BrandAlchemist",
+  "description": "A comprehensive AI-powered brand identity generator. Input your mission, and receive a complete Brand Bible including logos, color palettes, and typography using Gemini 3 Pro.",
+  "requestFramePermissions": []
+}
